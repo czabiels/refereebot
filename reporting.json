@@ -1,0 +1,47 @@
+[
+  {
+    "league": "NFL",
+    "name": "Scott Novak",
+    "season": 2026,
+    "availableBy": "2026-12-27",
+    "outlet": "SpinMoveSports",
+    "note": "Through Week 15, this crew led the NFL in accepted penalties per game.",
+    "url": "https://spinmovesports.com/blog/nfl-referee-crews/"
+  },
+  {
+    "league": "NFL",
+    "name": "Brad Rogers",
+    "season": 2026,
+    "availableBy": "2026-12-27",
+    "outlet": "SpinMoveSports",
+    "note": "Through Week 15, games involving this crew had the lowest accepted penalty rate in the NFL.",
+    "url": "https://spinmovesports.com/blog/nfl-referee-crews/"
+  },
+  {
+    "league": "NFL",
+    "name": "Bill Vinovich",
+    "season": 2026,
+    "availableBy": "2026-12-30",
+    "outlet": "Bengals On SI",
+    "note": "The Week 17 preview placed this crew near the low end of the league for accepted penalties and offensive holding.",
+    "url": "https://www.si.com/nfl/bengals/onsi/referee-report-white-hat-for-bengals-nye-game-is-on-a-heater-with-the-ravens-01mb1kh148er"
+  },
+  {
+    "league": "NFL",
+    "name": "Adrian Hill",
+    "season": 2025,
+    "availableBy": "2026-01-05",
+    "outlet": "Acme Packing Company",
+    "note": "The playoff preview placed Hill’s 2025 crew second in flags per game. That count includes flags beyond accepted penalties.",
+    "url": "https://www.acmepackingcompany.com/green-bay-packers-news/77756/nfl-announces-packers-bears-will-have-a-flag-happy-referee"
+  },
+  {
+    "league": "NCAAF",
+    "name": "Michael VanderVelde",
+    "season": 2025,
+    "availableBy": "2026-01-31",
+    "outlet": "Pro Football Network",
+    "note": "The national championship preview described a typical FBS penalty count, with false starts and holding especially prominent.",
+    "url": "https://www.profootballnetwork.com/cfb/cfp-national-championship-referees-indiana-miami-officiating-crew/"
+  }
+]
