@@ -1,0 +1,7 @@
+{
+ "name":"slatewave-referee-context",
+ "private":true,
+ "type":"module",
+ "engines":{"node":">=22"},
+ "scripts":{"update":"node update.mjs","test":"node --test"}
+}
